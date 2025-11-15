@@ -1,0 +1,13 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; padding: 0; background:#f3f4f6 }
+.app { max-width:720px; margin:20px auto; background:#fff; border-radius:8px; box-shadow:0 6px 18px rgba(10,10,10,0.08); overflow:hidden }
+.header { padding:16px; background:#111827; color:#fff; font-weight:600 }
+.chat { padding:16px; height:60vh; overflow:auto }
+.msg { margin-bottom:12px }
+.msg.user { text-align:right }
+.msg .bubble { display:inline-block; padding:10px 12px; border-radius:12px; max-width:80% }
+.msg.user .bubble { background:#111827; color:#fff; border-bottom-right-radius:2px }
+.msg.bot .bubble { background:#e5e7eb; color:#111827; border-bottom-left-radius:2px }
+.inputBar { display:flex; padding:12px; gap:8px; border-top:1px solid #e6e7eb }
+.inputBar input { flex:1; padding:10px; border-radius:8px; border:1px solid #d1d5db }
+.inputBar button { padding:10px 14px; border-radius:8px; border:none; background:#111827; color:#fff }
+.small { font-size:0.9rem; color:#6b7280; margin-top:6px }
